@@ -1,0 +1,41 @@
+body {
+      background-color: #ef97cc;
+      color: rgb(255, 255, 255);
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+    }
+    .hero {
+      background: url('fondo.jpg') center/cover no-repeat;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      color: #ff4ccc;
+      text-shadow: 2px 2px #000;
+    }
+    .btn-pink {
+      background-color: #ff4ccc;
+      color: white;
+      border: none;
+    }
+    .btn-pink:hover {
+      background-color: #e13fae;
+    }
+    .product-img {
+      border-radius: 10px;
+      width: 100%;
+      object-fit: cover;
+      height: 250px;
+    }
+    footer {
+      padding: 20px;
+      background: #111;
+      text-align: center;
+    }
+   .navbar {
+      background-color: #ed92e3;
+    }
+    .navbar-brand, .nav-link {
+      color: #fff !important;
+    }
